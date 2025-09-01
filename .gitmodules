@@ -1,0 +1,3 @@
+[submodule "holmesgpt"]
+	path = holmesgpt
+	url = https://github.com/robusta-dev/holmesgpt.git
